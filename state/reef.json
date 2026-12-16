@@ -1,5 +1,12 @@
 {
   "last_synced": "2026-12-16",
-  "creatures": [],
-  "contrib_total": 0
+  "creatures": [
+    {
+      "type": "fish",
+      "born": "2026-12-16",
+      "x": 11,
+      "y": 30
+    }
+  ],
+  "contrib_total": 1
 }
