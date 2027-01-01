@@ -1,5 +1,5 @@
 {
-  "total_reefs": 1,
+  "total_reefs": 2,
   "reefs": [
     {
       "id": "2026-06-reef-01",
@@ -13,6 +13,19 @@
         "kelp": 0
       },
       "image": "scrapbook/reefs/2026-06-reef-01.gif"
+    },
+    {
+      "id": "2026-12-reef-01",
+      "from": "2026-12-16",
+      "to": "2026-12-31",
+      "reason": "month-end",
+      "contributions": 1,
+      "counts": {
+        "coral": 0,
+        "fish": 1,
+        "kelp": 0
+      },
+      "image": "scrapbook/reefs/2026-12-reef-01.gif"
     }
   ]
 }
